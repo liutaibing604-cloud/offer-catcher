@@ -1,0 +1,63 @@
+import { Job, StudentProfile } from './types'
+
+export const defaultProfile: StudentProfile = {
+  name: '李同学',
+  school: '华东城市大学',
+  major: '工程管理',
+  education: '本科',
+  grade: '大三',
+  directions: '工程管理、地产管培生、企业运营、HR 实习',
+  cities: '上海、杭州、南京',
+  skills: 'CAD、Revit、Excel、Python、数据分析、项目协同、PPT',
+  certificates: '大学英语六级、全国计算机二级',
+  internships: '某工程咨询公司项目实习生：协助整理项目进度数据与会议纪要，使用 Excel 维护 200 余条项目台账，参与跨部门沟通与资料归档。',
+  projects: '校园建筑节能分析项目：负责数据清洗、可视化和汇报材料制作，使用 Python 分析能耗数据，提出 3 项优化建议；大学生创新项目：担任项目协调人，跟进 5 人团队任务进度。',
+  resume: '李同学，工程管理本科大三。掌握 CAD、Revit、Excel、Python 等工具，具备数据分析、项目协同和沟通表达能力。曾在工程咨询公司担任项目实习生，维护 200 余条项目台账，整理项目进度数据和会议纪要。参与校园建筑节能分析项目，负责数据清洗、可视化与成果汇报，并协调团队推进任务。求职方向为工程管理、企业运营、地产管培生及 HR 实习。',
+}
+
+export const sampleJobs: Job[] = [
+  {
+    id: 'job-hr',
+    company: '星云科技',
+    title: 'HR 实习生',
+    city: '上海',
+    type: '日常实习',
+    responsibilities: '协助招聘岗位发布、简历筛选、面试安排与候选人沟通；维护招聘数据和人才库；支持校园招聘活动及雇主品牌内容运营。',
+    requirements: '本科及以上在读，大三优先；每周实习 4 天，连续 3 个月；熟练使用 Excel 和 PPT；沟通协调能力强，对人力资源和互联网行业有兴趣。',
+    link: 'https://example.com/jobs/hr-intern',
+    tags: '招聘,简历筛选,Excel,沟通协调,校园招聘,数据统计',
+  },
+  {
+    id: 'job-ops',
+    company: '远航智造',
+    title: '校招运营实习生',
+    city: '杭州',
+    type: '校招实习',
+    responsibilities: '协助业务运营数据整理与周报输出；跟进重点项目进度；协调销售、交付与产品团队；参与流程优化和运营活动复盘。',
+    requirements: '本科及以上学历，专业不限；熟练使用 Excel、PPT，具备数据分析能力；逻辑清晰、执行力强，有项目协同经验优先。',
+    link: 'https://example.com/jobs/ops-intern',
+    tags: '运营,数据分析,Excel,项目协同,流程优化,复盘',
+  },
+  {
+    id: 'job-project',
+    company: '筑衡工程咨询',
+    title: '项目助理',
+    city: '南京',
+    type: '实习',
+    responsibilities: '协助项目经理进行工程资料整理、进度跟踪和会议纪要输出；维护项目台账；参与客户沟通及项目成果汇报。',
+    requirements: '工程管理、土木工程相关专业本科在读；熟练使用 CAD、Excel、PPT；了解工程项目流程；细致负责，具备沟通协调能力。',
+    link: 'https://example.com/jobs/project-assistant',
+    tags: '工程管理,CAD,项目进度,项目台账,会议纪要,客户沟通',
+  },
+  {
+    id: 'job-realestate',
+    company: '城启置业',
+    title: '工程管理实习生',
+    city: '上海',
+    type: '暑期实习',
+    responsibilities: '参与项目现场巡检与工程进度管理；协助图纸审核、资料归档和跨单位协调；整理质量、安全与进度数据。',
+    requirements: '土木工程、工程管理等相关专业；熟悉 CAD，了解 Revit 或 BIM；能适应项目现场工作；具备责任心和团队协作意识。',
+    link: 'https://example.com/jobs/engineering-intern',
+    tags: '工程管理,CAD,Revit,BIM,现场巡检,进度管理,团队协作',
+  },
+]
